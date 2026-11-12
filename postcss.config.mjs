@@ -1,6 +1,4 @@
-import { createRequire } from 'module';
 
-const require = createRequire(import.meta.url);
 
 /** @type {import('postcss-load-config').Config} */
 const config = {
@@ -9,4 +7,4 @@ const config = {
   },
 }
 
-export default config;    
+export default config;
