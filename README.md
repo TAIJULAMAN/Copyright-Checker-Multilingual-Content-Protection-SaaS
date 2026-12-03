@@ -37,7 +37,7 @@
 
 <!-- Live Demo & CTA Links -->
 <p align="center">
-  <a href="#overview"><b>Explore Platform</b></a> &nbsp;•&nbsp;
+  <a href="https://copyrightchecker.de/en"><b>Explore Live</b></a> &nbsp;•&nbsp;
   <a href="#architecture"><b>Architecture</b></a> &nbsp;•&nbsp;
   <a href="#core-features"><b>Core Features</b></a> &nbsp;•&nbsp;
   <a href="https://github.com/TAIJULAMAN/copywright-music-detect-website/issues"><b>Report Bug</b></a> &nbsp;•&nbsp;
